@@ -13,7 +13,7 @@
 | **Domain** | SHIELDBASE (Windows Server 2022, 2022 DFL) |
 | **Threat Actor** | CRIMSON OSPREY (state-level APT) |
 | **Incident declared** | 2023-01-24 UTC |
-| **Investigator** | Nebulae |
+| **Investigator** | Ayush-Singh986 |
 | **Role** | External IR consultant |
 | **Initial responders** | Roger Sydow (IT Admin), Clint Barton (IT Security Analyst) |
 

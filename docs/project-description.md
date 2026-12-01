@@ -380,4 +380,4 @@ that turns a checklist-runner into an investigator.
 ---
 
 *Built on the SANS SIFT Workstation. Released under the [MIT License](../LICENSE).
-Code: https://github.com/nebulae/trudi*
+Code: https://github.com/Ayush-Singh986/trudi*

@@ -27,7 +27,7 @@ Two ways to evaluate TRUDI, shortest first:
 ## Install (both paths)
 
 ```bash
-git clone https://github.com/nebulae/trudi ~/trudi
+git clone https://github.com/Ayush-Singh986/trudi ~/trudi
 cd ~/trudi
 ./install.sh
 ```

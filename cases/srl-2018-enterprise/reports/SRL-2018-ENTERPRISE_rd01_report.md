@@ -2,7 +2,7 @@
 
 **Scope:** full enterprise sweep — **all available Windows memory images malfind-examined** + disk triage on rd-01/rd-02/DC/file-server/dmz-ftp.
 **Domain:** SHIELDBASE | **Threat actor (case-designated label):** CRIMSON OSPREY
-**Investigator:** Nebulae (TRUDI orchestrator) | **Report date:** 2026-06-13
+**Investigator:** Ayush-Singh986 (TRUDI orchestrator) | **Report date:** 2026-06-13
 **Audit log:** `reports/SRL-2018-ENTERPRISE_trace.{json,md}` (457 trace entries, 183 tool calls, 51 findings, 12 CONFIRMED)
 
 > Evidence is **Aug–Sep 2018**. **CRIMSON OSPREY** is the case label, not a corroborated group. Malware *family* (Cobalt Strike) held SUSPECTED; **PowerShell Empire** cradle CONFIRMED / family LIKELY.

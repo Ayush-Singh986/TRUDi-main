@@ -289,7 +289,7 @@ if [ -d "$HOME/vera" ]; then
     fi
 else
     echo "    vera not found at ~/vera — pilot mode runs without the .vera mirror."
-    echo "    To enable: git clone https://github.com/nebulae/vera ~/vera && rerun install.sh"
+    echo "    To enable: git clone https://github.com/Ayush-Singh986/vera ~/vera && rerun install.sh"
 fi
 
 # ── 4. Environment file ───────────────────────────────────────────────────────

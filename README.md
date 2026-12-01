@@ -31,6 +31,8 @@ Built for the [Find Evil! hackathon](https://findevil.devpost.com/) — SANS Ins
 
 ## How it works
 
+![TRUDI system architecture](docs/media/architecture.png)
+
 TRUDI is a **three-model system** — one analyst and two independently-configured reasoning models that direct and challenge it:
 
 **Claude (primary analyst)** — orchestrates the investigation, selects tools, runs them via the TRUDI MCP server, interprets output, and writes the report.
@@ -127,7 +129,7 @@ Verify after install: `for b in pffexport readpst fls ewfmount tcpxtract; do com
 ## Setup
 
 ```bash
-git clone https://github.com/nebulae/trudi ~/trudi
+git clone https://github.com/Ayush-Singh986/trudi ~/trudi
 cd ~/trudi
 ./install.sh
 ```
